@@ -1,6 +1,8 @@
 cmake_minimum_required(VERSION 3.16.0)
 
-project(heaptrack)
+project(heaptrack
+	VERSION 1.6.80
+)
 enable_testing()
 
 if(NOT CMAKE_BUILD_TYPE)
@@ -8,10 +10,7 @@ if(NOT CMAKE_BUILD_TYPE)
   set(CMAKE_BUILD_TYPE RelWithDebInfo CACHE STRING "Choose the type of build." FORCE)
 endif()
 
-set(HEAPTRACK_VERSION_MAJOR 1)
-set(HEAPTRACK_VERSION_MINOR 6)
-set(HEAPTRACK_VERSION_PATCH 80)
-set(HEAPTRACK_LIB_VERSION 1.6.80)
+set(HEAPTRACK_LIB_VERSION ${heaptrack_VERSION})
 set(HEAPTRACK_LIB_SOVERSION 2)
 set(HEAPTRACK_FILE_FORMAT_VERSION 3)
 

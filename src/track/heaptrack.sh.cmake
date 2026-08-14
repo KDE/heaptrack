@@ -275,7 +275,7 @@ while true; do
             shift
             ;;
         "-v" | "--version")
-            echo "heaptrack @HEAPTRACK_VERSION_MAJOR@.@HEAPTRACK_VERSION_MINOR@.@HEAPTRACK_VERSION_PATCH@"
+            echo "heaptrack @heaptrack_VERSION_MAJOR@.@heaptrack_VERSION_MINOR@.@heaptrack_VERSION_PATCH@"
             exit 0
             ;;
         "-i" | "--interpret")
