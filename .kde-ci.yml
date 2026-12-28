@@ -2,17 +2,6 @@
 # SPDX-License-Identifier: CC0-1.0
 
 Dependencies:
-- 'on': ['Linux/Qt5']
-  'require':
-    'frameworks/extra-cmake-modules': '@stable'
-    'frameworks/kcoreaddons': '@stable'
-    'frameworks/ki18n': '@stable'
-    'frameworks/kconfigwidgets': '@stable'
-    'frameworks/kio': '@stable'
-    'frameworks/kiconthemes': '@stable'
-    'frameworks/threadweaver': '@stable'
-    'graphics/kdiagram': '@stable'
-
 - 'on': ['Linux/Qt6']
   'require':
     'frameworks/extra-cmake-modules': '@latest-kf6'
